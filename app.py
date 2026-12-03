@@ -15,6 +15,7 @@ def salva_attivita(lista):
 
 def main():
     attivita = carica_attivita()
+    print(f"Totale attività: {len(attivita)}")
     while True:
         print("\n--- GESTORE ATTIVITÀ ---")
         for i, item in enumerate(attivita, 1):
